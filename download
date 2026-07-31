@@ -1,0 +1,66 @@
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Tableau
+*.twbx
+*.hyper
+*.tde
+*.tds
+
+# Data (large files - download separately)
+# data/HR_Employee_Attrition.csv  # Uncomment if you do not want to track the CSV
+
+# Logs and temp
+*.log
+*.tmp
+temp/
+tmp/
+
+# OS generated
+ehthumbs.db
+Icon?
+
+# Local config
+.env
+.env.local
+config.local.*
+
+# Output / exports
+exports/
+output/
+*.csv.bak
