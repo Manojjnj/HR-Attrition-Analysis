@@ -1,0 +1,16 @@
+# HR Attrition Analysis - Environment Dependencies
+# Note: Core analysis uses SQL, Excel, and Tableau.
+# Python packages listed for optional data validation / reproducibility scripts.
+
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+sqlalchemy>=2.0.0
+
+# Optional: SQLite for local SQL experimentation
+# (Most scripts are written for standard SQL and work with MySQL/PostgreSQL/SQL Server)
+
+# Documentation
+# markdown, etc. not required at runtime
